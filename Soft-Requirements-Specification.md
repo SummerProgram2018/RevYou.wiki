@@ -21,7 +21,7 @@ Our overall scope is to create a game review site that allows users to specify d
 RevYou is an aggregated review site, meaning it takes reviews from other sites such as steam and Metta critique and puts them all in one place, which is our site RevYou. Our site will be unique to other review sites as users can give specific filtering options regarding the reviewer's age, and reputation and how old the review can be. Despite being an aggregated review site, users can add their own reviews about a product directly onto our website. Some features such as creating a review will require an account. The ingenuity of our site comes from the account creation process. When users sign up for our website, they complete details such as age and interests which will help later when writing reviews so this type of information does not have to be specified again. Reviewers having an account will make users searching for reviews convenient. 
 
 ## Package Diagram
-!(https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS5-Package-Diagram.jpg)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS5-Package-Diagram.jpg)
 ## Use cases
 ### Actor & Stakeholer Table
 
