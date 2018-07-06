@@ -36,8 +36,6 @@
 |NFR 10|The website will allow customers to specify the search parameters|
 
 
-#### Security
-
 ### Initial Test Plan (optional)
 
 ### Wireframes
