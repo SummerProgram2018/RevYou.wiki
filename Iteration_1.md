@@ -12,9 +12,9 @@
 ## Iteration Goals
 The goals of the first iteration of our project is to demonstrate the core feature of our site in the context  of video games. These includes:
 
--Ability to search for a range of games on our site
--Ability to gives detailed reviews on games
--Ability to make in depth queries on game reviews
+-[]Ability to search for a range of games on our site
+-[]Ability to gives detailed reviews on games
+-[]Ability to make in depth queries on game reviews
 
 These goals represent the core features of our application 
 
