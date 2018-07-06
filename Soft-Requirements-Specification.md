@@ -83,7 +83,7 @@ Unsupported hardware include, VR , racing wheels , joysticks, Wii fit boards, gu
 ## User Interface Prototype
 
 ### Homepage
-! [ ] (https://github.com/SummerProgram2018/RevYou/blob/master/public/images/homepage_1.PNG)
+![HomePage](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/homepage_1.PNG)
 
 
 ## Requirements Table (optional)
