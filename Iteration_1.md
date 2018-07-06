@@ -35,6 +35,7 @@ https://trello.com/b/VdjQMHUP/revyou
 
 - [Soft Design Specification](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Design-Specification)
 - [Soft Requirements Specification](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification)
+- [Risk Management](https://github.com/SummerProgram2018/RevYou/wiki/Risk-Management)
 
 ## Meeting Summaries
 The team has daily stand ups where we discuss what we achieved yesterday and what we plan to have done today.
