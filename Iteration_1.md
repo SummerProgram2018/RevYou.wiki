@@ -32,7 +32,9 @@ Task management within the project is taking place within our trello board which
 https://trello.com/b/VdjQMHUP/revyou
 
 ## Documentation
-Relevant docs. diagrams
+
+[Soft Design Specification](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Design-Specification)
+[Soft Requirements Specification](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification)
 
 ## Meeting Summaries
 
