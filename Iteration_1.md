@@ -56,4 +56,4 @@ The team has daily stand ups where we discuss what we achieved yesterday and wha
 ### Process, Methods & Tools
 
 ## Next Iteration Planning
-- Link to [[Iter2]] page
+Due to the time constraint the team is currently only focusing on iteration 1
