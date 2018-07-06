@@ -41,12 +41,10 @@
 |Risk 29|No adequate procedures and resources to assure product quality|3|3|
 |Risk 30|Change procedures or version control, including installation site(s) are not adequate|1|1|
 |-|Work Environment|||
-|Risk 31|Project lacks awareness of mission or goals, communication of technical information among peers
-and managers|3|3|
+|Risk 31|Project lacks awareness of mission or goals, communication of technical information among peers and managers|3|3|
 |-|Resources|||
 |Risk 32|Project schedule inadequate or unstable|3|5|
-|Risk 33|Staff inexperienced, lack domain knowledge, lack skills,
-or is not adequately sized|3|3|
+|Risk 33|Staff inexperienced, lack domain knowledge, lack skills, or is not adequately sized|3|3|
 |-|Contract|||
 |Risk 34|Program has critical dependencies on outside products or services|2|3|
 |-|Program Interfaces|||
