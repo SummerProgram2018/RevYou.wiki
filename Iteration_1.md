@@ -16,10 +16,14 @@ The goals of the first iteration of our project is to demonstrate the core featu
 - [ ] Ability to gives detailed reviews on games
 - [ ] Ability to make in depth queries on game reviews
 
-These goals represent the core features of our application 
-
 
 ## Team Roles
+
+- James Burns
+- Christopher Thorpe
+- Mikaela Somerville
+- LIANGZHENYU
+- Tony Xinyi
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
