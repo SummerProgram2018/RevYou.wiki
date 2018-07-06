@@ -22,6 +22,19 @@ RevYou is an aggregated review site, meaning it takes reviews from other sites s
 
 ## Package Diagram
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS5-Package-Diagram.jpg)
+
+## Package Description
+
+| Package Name | Package Description|
+| --- | --- |
+| Account Handling | The Account handling package handles everything related to account management and account creation. Accounts can also be added, removed, and edited from this package. |
+| Income Streams | This package deals with how Ratbit will receive income from the website. Mainly from sources of sponsors such as uplay and such. Advertisement will also be a form of income. |
+| Review Searching | This package will handle how the user searches for a review. This package allows users to specify specific filters to search for in a review such as age, gender, and date of review publication. |
+| Created Reviews | This package handles how reviews are created for the website. This package ensures that only account holders can create a review |
+| Aggregated Reviews | This package handles reviews from other websites and ensures that they meet with the users searching criteria. |
+|Reputation | This package handles the reputation of both the reviewer and the review made by a reviewer. Reputation of a review is established by calculating how many upvotes compared to downvotes the review has compared to other reviews in the same category. A reviewer reputation is calculated by how many upvotes and downvotes they have in total over all the reviews they have made. Only reviews that have been created on RevYou can get a reputation. |
+
+
 ## Use cases
 ### Actor & Stakeholer Table
 
