@@ -27,9 +27,9 @@ The goals of the first iteration of our project is to demonstrate the core featu
 - Tony Xinyi (User interface)
 
 ## Task Management
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
-#### Total Estimation
-#### Screen shots
+Task management within project is taking place within our trello board which can be seen below.
+
+https://trello.com/b/VdjQMHUP/revyou
 
 ## Documentation
 Relevant docs. diagrams
