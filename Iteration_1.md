@@ -19,11 +19,12 @@ The goals of the first iteration of our project is to demonstrate the core featu
 
 ## Team Roles
 
-- James Burns
-- Christopher Thorpe
-- Mikaela Somerville
-- LIANGZHENYU
-- Tony Xinyi
+- James Burns (Team Leader) (System architect)
+- Christopher Thorpe (Manager)
+- Mikaela Somerville (Technical documentation)
+- ZhangYang (Vice Leader) (Quality Control)
+- LIANGZHENYU (Product Manager)
+- Tony Xinyi (User interface)
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
