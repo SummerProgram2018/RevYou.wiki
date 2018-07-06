@@ -27,7 +27,7 @@ The goals of the first iteration of our project is to demonstrate the core featu
 - Tony Xinyi (User interface)
 
 ## Task Management
-Task management within project is taking place within our trello board which can be seen below.
+Task management within the project is taking place within our trello board which can be seen below.
 
 https://trello.com/b/VdjQMHUP/revyou
 
