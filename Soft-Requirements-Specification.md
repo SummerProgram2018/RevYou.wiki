@@ -37,12 +37,25 @@ RevYou is an aggregated review site, meaning it takes reviews from other sites s
 
 ## Use cases
 ### Actor & Stakeholer Table
+| Actor Name | Description |
+| --- | --- |
+| Website Developer | The website team, us, that manage the website and ensures it upkeep and functionality |
+| Reviewer | A particular user that writes either reviews for a living or a consumer that has created a account and written at least one review |
+| Consumer | A particular user that does not have a account and is primarily on our website to search for a particular products review. All features are available to this type of actor except writing a review. Writing a review is restricted to people that have accounts. |
 
 ### Main Use-case Diagram
 
-### UC1
+### UC1 - Review Searching
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS1-Review-Searching.jpg)
 
-### UC2
+### UC2 - Income Streams
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS2-Income-Streams.jpg)
+
+### UC3 - Reputation
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS3-Reputation.jpg)
+
+### UC4 - Account Handling
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS4-Account-Handling.jpg)
 
 ## User Stories
 
