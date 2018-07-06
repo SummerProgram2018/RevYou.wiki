@@ -33,10 +33,23 @@ https://trello.com/b/VdjQMHUP/revyou
 
 ## Documentation
 
-[Soft Design Specification](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Design-Specification)
-[Soft Requirements Specification](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification)
+- [Soft Design Specification](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Design-Specification)
+- [Soft Requirements Specification](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification)
 
 ## Meeting Summaries
+The team has daily stand ups where we discuss what we achieved yesterday and what we plan to have done today.
+
+###(5/07)
+- James plans to work on web scraper
+- Chris and Mikaela plan to work on the SRS
+- Stephan, Andrea and Tony plan to start work on the Home Page and Query Page.
+
+###(6/07)
+- James believes he has finished web scraper but needs better internet to run it, plans to try to run it today and will also work on state machines
+- Chris and Mikaela have completed a draft of the SRS
+- Chris will be working on the iteration 1 document and parts of the SDS
+- Mikaela will focus on completing the SDS
+- The UI team have made rough/working pages of the Home page, Query page and Review page. They plan to continue work on them today
 
 ## Retrospective
 
