@@ -29,6 +29,8 @@ The goals of the first iteration of our project is to demonstrate the core featu
 ## Task Management
 Task management within the project is taking place within our trello board which can be seen below.
 
+![Trello Image  (09/07)](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/TRELLO9-07.PNG)
+
 https://trello.com/b/VdjQMHUP/revyou
 
 ## Documentation
