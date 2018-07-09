@@ -82,6 +82,17 @@ Unsupported hardware include, VR , racing wheels , joysticks, Wii fit boards, gu
 
 ### Additional Requirements
 
+|Ref. #|Description|
+|---|---|
+|NFR 01|The website will be accessible 98% of the time|
+|NFR 02|The website will keep users data safe|
+|NFR 03|All account passwords will be salted and hashed|
+|NFR 04|All users will be able to edit and remove their account at any time|
+|NFR 05|All income producers will receive a thorough background check when apply |
+|NFR 06|Users can report inappropriate reviews with illicit content|
+|NFR 07|There will be zero illicit content|
+|NFR 08|The reviewer can add how many hours they played the game for|
+
 ## User Interface Prototype
 
 ### Homepage
