@@ -12,5 +12,11 @@ Tasks following the SRS review
 
 | # | Task | Assigned to | Status |
 |---|------|-------------|--------|
-| 1 |      |             |        |
-| 2 |      |             |        |
+| 1 | Draft Goal | Mikeala | Complete |
+| 2 | Draft Scope | Mikeala  | Complete |
+| 3 | Draft Overview | Mikeala | Complete|
+| 4 | Draft Package Diagrams | Mikeala | Complete|
+| 5 | Draft Use Cases | Mikeala | Complete |
+| 6 | Draft User Stories | Chris | Complete |
+| 7 | Draft Non-functional Requirements | Chris | Complete |
+| 8 | Add User Interface Prototype | Chris | Complete |
