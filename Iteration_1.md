@@ -52,7 +52,13 @@ The team has daily stand ups where we discuss what we achieved yesterday and wha
 - Mikaela will focus on completing the SDS
 - The UI team have made rough/working pages of the Home page, Query page and Review page. They plan to continue work on them today
 
-## Retrospective
+### (9/07)
+- James believes he will have the scraper working in 30 minutes, His first goal is to get it working and his second is to add what he scrapes to the database
+- Over the weekend Tony added theme selection to the web pages
+- The UI team wants to touch up some of the pages and design dynamic formats on pages
+- The UI team also wants to "Finish up the Database"
+- The report writing team will continue to add to the reports and touch up sections which have been drafted
+## Retrospective (1)
 
 ### What did you do?
 
