@@ -10,11 +10,13 @@
 ## Introduction
 ### Goal
 
-The goal for our project is to create a aggregated review site that will allow users to specify more clearly the type of reviews they are looking for regarding the product they are searching for. Users should have more control over the review filters such as specifying the age of the reviewer and date the review was posted. Even though other aggregated review sites exist, our review site will allow users to find specific aggregated reviews that will allow them to find a review that shares the same opinions and then allowing the users to find a product that is right for them. The overall goal for our website is to make is a review site for all products and not just games but for the beginning phases of this project we will focus primarily on a game review website, with later expansion.
+The goal for our project is to create a aggregated review site that will allow users to specify more clearly the type of reviews they are looking for regarding the product they are searching for. Users should have more control over the review filters such as specifying the age of the reviewer and date the review was posted. Even though other aggregated review sites exist, our review site will allow users to find specific aggregated reviews that will allow them to find a review that shares the same opinions and then allowing the users to find a product that is right for them. The overall goal for our website is to make is a review site for all products and not just games but for the beginning phases of this project, we will focus primarily on a game review website, with later expansion.
 
 ### Scope
 
 Our overall scope is to create a game review site that allows users to specify details about a reviewer to further help the user in finding a product that is right for them based on there defined criteria. For this implementation scope, RevYou will focus on the game review side of the site and not any other for of products. This will be for later implementations.
+
+Premium account membership is not within the scope of the whole project. A mobile website version for RevYou is out of this implementations scope But will be created in later versions.MySQL and MyPHP databases are out of scope for this iteration and will be worked on in following iterations to come. Currently, we will use a JSON file to act as our database for the demo.
 ### Glossary
 ### Overview
 
