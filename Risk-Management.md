@@ -58,4 +58,5 @@ Risk management matrix retrieved from documentation provided by Professor Richar
 
 ## Mitigation Plan
 |Risk |Outcome|Risk factor|Mitigation Plan|
-|Risk 03|Requirements unclear or in need of interpretation : *The assigned work is unclear * Degree of depth regarding certain sections is unclear|IN|Monitoring: Asking the lecturer when unclear of requirements. Risk Reduction: Working with up to date information on the task|
+|---|---|---|---|
+|Risk 03|**Requirements unclear or in need of interpretation :** 1.The assigned work is unclear 2.Degree of depth regarding certain sections is unclear|IN|**Monitoring:** Asking the lecturer when unclear of requirements. **Risk Reduction:** Working with up to date information on the task|
