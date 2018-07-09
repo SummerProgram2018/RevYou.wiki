@@ -46,16 +46,16 @@ RevYou is an aggregated review site, meaning it takes reviews from other sites s
 ### Main Use-case Diagram
 
 #### UC1 - Review Searching
-![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS1-Review-Searching.jpg)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/review%20searching.png)
 
 #### UC2 - Income Streams
-![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS2-Income-Streams.jpg)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/income%20streams.png)
 
 #### UC3 - Reputation
-![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS3-Reputation.jpg)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/reputation.png)
 
 #### UC4 - Account Handling
-![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/SRS4-Account-Handling.jpg)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/account%20handling.png)
 
 ## User Stories
 
