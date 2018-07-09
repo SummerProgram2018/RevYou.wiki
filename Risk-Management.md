@@ -50,3 +50,12 @@
 |-|Program Interfaces|||
 |Risk 35|Customer problems such as a lengthy document-approval cycle, poor communication, or inadequate domain expertise|-|-|
 |Risk 36|Politics causing a problem for the program|-|-|
+
+### Risk Matrix
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/Risk%20Matrix.png)
+
+Risk management matrix retrieved from documentation provided by Professor Richard Thomas for CSSE3002 semester one 2018.
+
+## Mitigation Plan
+|Risk |Outcome|Risk factor|Mitigation Plan|
+|Risk 03|Requirements unclear or in need of interpretation : *The assigned work is unclear * Degree of depth regarding certain sections is unclear|IN|Monitoring: Asking the lecturer when unclear of requirements. Risk Reduction: Working with up to date information on the task|
