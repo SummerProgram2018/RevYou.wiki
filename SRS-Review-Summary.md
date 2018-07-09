@@ -20,3 +20,5 @@ Tasks following the SRS review
 | 6 | Draft User Stories | Chris | Complete |
 | 7 | Draft Non-functional Requirements | Chris | Complete |
 | 8 | Add User Interface Prototype | Chris | Complete |
+| 9 | Remake Package diagrams | Mikeala | Complete |
+| 10 | Proof Read SRS | Chris | Doing |
