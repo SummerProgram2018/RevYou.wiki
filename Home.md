@@ -1,1 +1,1 @@
-Welcome to the RevYou wiki!
+RevYou is an aggregated review site aimed at giving the customer the most control over who's review they are reading.
