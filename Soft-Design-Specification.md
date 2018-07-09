@@ -3,6 +3,7 @@
 ## Introduction Document Goals
 
 ### Main Product Features & Capabilities
+The main product features of RevYou is the ability for consumers to have more control over the type of review searching and filtering compared to other review sites. Searching features such as searching by a specific date of publication of a review and filtering by gender and age will be our biggest features that will separate our review sites from others. The design of our website is put into the capable hands of three of our teams best UI designers and front-end designers. After our initial implementation plans of expanding RevYou into a anything review site will be put underway. Currently, RevYou will focus on game review but has plans to expand later into different forms of products reviews such as clothing, electronics, and anything else people would search for reviews of.
 
 ## Related Documentation
 - [Risk Management](Project-inception#risk-management)
