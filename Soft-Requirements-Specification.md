@@ -21,6 +21,13 @@ Future iterations of the site will run SQL but for its early iterations data wil
 
 Premium account membership is not within the scope of the whole project. A mobile website version for RevYou is out of this implementations scope But will be created in later versions.MySQL and MyPHP databases are out of scope for this iteration and will be worked on in following iterations to come. Currently, we will use a JSON file to act as our database for the demo.
 ### Glossary
+
+| Term | Description |
+| --- | --- |
+| PUG | Formally known as Jade, Is a coding language that uses Node.js to turn PUG code into HTML code readable by a browser. Node is designed to be used for scalable network applications. |
+| Node.js | Its a framework that aids in website developments |
+| CoffeeScript | Is a coding language that makes writing JavaScript easier and more efficient. |
+
 ### Overview
 
 RevYou is an aggregated review site, meaning it takes reviews from other sites such as steam and Metta critique and puts them all in one place, which is our site RevYou. Our site will be unique to other review sites as users can give specific filtering options regarding the reviewer's age, and reputation and how old the review can be. Despite being an aggregated review site, users can add their own reviews about a product directly onto our website. Some features such as creating a review will require an account. The ingenuity of our site comes from the account creation process. When users sign up for our website, they complete details such as age and interests which will help later when writing reviews so this type of information does not have to be specified again. Reviewers having an account will make users searching for reviews convenient. 
