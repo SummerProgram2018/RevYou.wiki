@@ -24,7 +24,7 @@ The goals of the first iteration of our project is to demonstrate the core featu
 - Mikaela Somerville (Technical documentation)
 - ZhangYang (Vice Leader) (Quality Control)
 - LIANGZHENYU (Product Manager)
-- Tony Xinyi (User interface)
+- Tony Li(User interface)
 
 ## Task Management
 Task management within the project is taking place within our trello board which can be seen below.
