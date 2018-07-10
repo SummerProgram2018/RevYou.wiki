@@ -27,6 +27,7 @@ Premium account membership is not within the scope of the whole project. A mobil
 | PUG | Formally known as Jade, Is a coding language that uses Node.js to turn PUG code into HTML code readable by a browser. |
 | Node.js | Its a framework that aids in website development. Node is designed to be used for scalable network applications.  |
 | CoffeeScript | Is a coding language that makes writing JavaScript easier and more efficient. |
+| Trello | Trello is a task board management system created by Atlassian that has been used to keep track of our tasks throughout this project. |
 
 ### Overview
 
