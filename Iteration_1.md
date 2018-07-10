@@ -60,6 +60,14 @@ The team has daily stand ups where we discuss what we achieved yesterday and wha
 - The UI team wants to touch up some of the pages and design dynamic formats on pages
 - The UI team also wants to "Finish up the Database"
 - The report writing team will continue to add to the reports and touch up sections which have been drafted
+
+### (10/07)
+- James completed scraping the data that is needed last session, today he'll be working on implementing a way to search through the reviews
+- Stephen is working on dynamic animation for the homepage
+- Andrea is working beautifying the all the pages (Quality control)
+- Mikeala is working on creating the user profile page and some documentation
+- Tony plans to work on better  querying and setting up the result page to display good values
+- Chris will be working on the presentation powerpoint
 ## Retrospective (1)
 
 ### What did you do?
