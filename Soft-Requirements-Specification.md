@@ -100,4 +100,8 @@ Unsupported hardware include, VR , racing wheels , joysticks, Wii fit boards, gu
 
 ### Homepage
 ![HomePage](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/homepage_1.PNG)
+### Profile Page
+
+The image for the "no user profile photo uploaded" image was obtained using the creative commons license.
+[01] I.B TyMaHe, "Person placeholder," Wikimedia Commons, Feb. 20, 2013. [Image]. Available: https://commons.wikimedia.org/wiki/File:Placeholder_no_text.svg. [Accessed: Jul. 07, 2018].
 
