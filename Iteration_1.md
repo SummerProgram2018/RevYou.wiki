@@ -65,9 +65,14 @@ The team has daily stand ups where we discuss what we achieved yesterday and wha
 - James completed scraping the data that is needed last session, today he'll be working on implementing a way to search through the reviews
 - Stephen is working on dynamic animation for the homepage
 - Andrea is working beautifying the all the pages (Quality control)
-- Mikeala is working on creating the user profile page and some documentation
+- Mikaela is working on creating the user profile page and some documentation
 - Tony plans to work on better  querying and setting up the result page to display good values
 - Chris will be working on the presentation powerpoint
+
+## (11/07) 
+- Tony redesigned form and allows queries of datasets, he had no major problems. He plans on doing user login, settings, themes, and typescript compiler
+- James did scrapping of products and helped implement searching. Still experiencing OS problems. He plans to work on passwords and security implementation.
+- Steven and Andrea working still on the homepage and implemented animations yesterday. No problems. The plan on implementing more features and styles to the homepage.
 ## Retrospective (1)
 
 ### What did you do?
