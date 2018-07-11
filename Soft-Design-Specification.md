@@ -26,9 +26,11 @@ The the first iteration of RevYou it will focus solely on video games.
 
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/deployment%20diagram.png)
 
+This deployment diagram will aid in ensuring a majority of the non-functional requirements will be met by ensuring security and privacy. Separating the user account details and the rest of the review storage data into two different databases will make it harder for SQL injection statements to be inserted in the search bar.
+
 ### CRC Cards & Class Diagrams
 
-### Behaviour : Sequence and/or State Diagrams
+### Behaviour: Sequence and/or State Diagrams
 
 ### Persistence
 
