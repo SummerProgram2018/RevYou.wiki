@@ -10,16 +10,16 @@
 * [Next Iteration Planning](#Next-Iteration-Planning)
 
 ## Iteration Goals
-The goals of the first iteration of our project is to demonstrate the core feature of our site in the context  of video games. These includes:
+The goals of the first iteration of our project is to demonstrate the core feature of our site in the context of video games. These includes:
 
 - [ ] Ability to search for a range of games on our site
 - [ ] Ability to gives detailed reviews on games
-- [ ] Ability to make in depth queries on game reviews
+- [ ] Ability to make in-depth queries on game reviews
 
 
 ## Team Roles
 
-- James Burns (Team Leader) (System architect)
+- James Burns (Team Leader) (System Architect)
 - Christopher Thorpe (Manager)
 - Mikaela Somerville (Technical documentation)
 - ZhangYang (Vice Leader) (Quality Control)
@@ -27,7 +27,7 @@ The goals of the first iteration of our project is to demonstrate the core featu
 - Tony Li(User interface)
 
 ## Task Management
-Task management within the project is taking place within our trello board which can be seen below.
+Task management within the project is taking place within our Trello board which can be seen below.
 
 ![Trello Image  (09/07)](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/TRELLO9-07.PNG)
 
@@ -40,7 +40,7 @@ https://trello.com/b/VdjQMHUP/revyou
 - [Risk Management](https://github.com/SummerProgram2018/RevYou/wiki/Risk-Management)
 
 ## Meeting Summaries
-The team has daily stand ups where we discuss what we achieved yesterday and what we plan to have done today.
+The team has daily stand-ups where we discuss what we achieved yesterday and what we plan to have done today.
 
 ### (5/07)
 - James plans to work on web scraper
@@ -58,7 +58,7 @@ The team has daily stand ups where we discuss what we achieved yesterday and wha
 - James believes he will have the scraper working in 30 minutes, His first goal is to get it working and his second is to add what he scrapes to the database
 - Over the weekend Tony added theme selection to the web pages
 - The UI team wants to touch up some of the pages and design dynamic formats on pages
-- The UI team also wants to "Finish up the Database"
+- The UI team also wants to "Finish up the Database."
 - The report writing team will continue to add to the reports and touch up sections which have been drafted
 
 ### (10/07)
@@ -66,32 +66,33 @@ The team has daily stand ups where we discuss what we achieved yesterday and wha
 - Stephen is working on dynamic animation for the homepage
 - Andrea is working beautifying the all the pages (Quality control)
 - Mikaela is working on creating the user profile page and some documentation
-- Tony plans to work on better  querying and setting up the result page to display good values
+- Tony plans to work on better  querying and to set up the result page to display good values
 - Chris will be working on the presentation powerpoint
 
 ## (11/07) 
 - Tony redesigned form and allows queries of datasets, he had no major problems. He plans on doing user login, settings, themes, and typescript compiler
 - James did scrapping of products and helped implement searching. Still experiencing OS problems. He plans to work on passwords and security implementation.
 - Steven and Andrea working still on the homepage and implemented animations yesterday. No problems. The plan on implementing more features and styles to the homepage.
+-Mikaela finished the template for the profile page. No major problems. Plans on working more on documentation such as wireframes and sequence diagrams.
 ## Retrospective (1)
 
 ### What did you do?
 
-- James worked on web scraper and did some high level design of the review data structures and started implanting into typescript
+- James worked on web scraper and did some high-level design of the review data structures and started implanting into typescript
 - The UI team worked on the homepage, search page and review page
 - We attempted to create full drafts of the SRS, SDS and Iteration 1 document
 
 ### What worked?
-- So far we have  not successfully scraped anything, We have identified what needs  to be scraped and how to scrape it and are migrating frameworks to a better option.
+- So far we have not successfully scraped anything, We have identified what needs to be scraped and how to scrape it and are migrating frameworks to a better option.
 - So far there have been no major problems with the UI foundations of the UI components have been set
 - We have progressed quite a bit in all of the reports, We have managed to find templates of most sections of the report we needed to write which worked quite well
 
 ### What didn't work?
-- the   tool that was planned to be used to scrape for game data is only supported on Linux, but not supported by the only version of Linux that anybody on the team runs. This problem was difficult to identify because the only person running Linux (James) had an internet connection so unreliable that it was not possible to test the script on that distro until near midday on Friday and identify the issue. This problem is being address for now by writing a simple script that does not utilise existing tools to provide enough data to facilitate a technical demo. A more comprehensive scraping script can be written at a later date.
-- So far there we have not encounter any major problems with the UI, we have had trouble deciding a background for our site
+- The tool that was planned to be used to scrape for game data is only supported on Linux, but not supported by the only version of Linux that anybody on the team runs. This problem was difficult to identify because the only person running Linux (James) had an internet connection so unreliable that it was not possible to test the script on that distro until near midday on Friday and identify the issue. This problem is being addressed for now by writing a simple script that does not utilise existing tools to provide enough data to facilitate a technical demo. A more comprehensive scraping script can be written at a later date.
+- So far we have not encountered any major problems with the UI, we have had trouble deciding on a background for our site
 - There were a few parts of the documents we had  to write where we were unsure what they should be filled with (This part for example)
 
 ### Process, Methods & Tools
 
 ## Next Iteration Planning
-Due to the time constraint the team is currently only focusing on iteration 1
+Due to the time constraint, the team is currently only focusing on iteration 1
