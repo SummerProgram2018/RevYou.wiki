@@ -74,6 +74,10 @@ The team has daily stand-ups where we discuss what we achieved yesterday and wha
 - James did scrapping of products and helped implement searching. Still experiencing OS problems. He plans to work on passwords and security implementation.
 - Steven and Andrea working still on the homepage and implemented animations yesterday. No problems. The plan on implementing more features and styles to the homepage.
 -Mikaela finished the template for the profile page. No major problems. Plans on working more on documentation such as wireframes and sequence diagrams.
+
+** (12/07)
+- Yesterday James worked on securely hashing the passwords for our site, today he will be working on fleshing out reviews and the process of writing them
+- Yestuday steven added for detail to the homepage,
 ## Retrospective (1)
 
 ### What did you do?
