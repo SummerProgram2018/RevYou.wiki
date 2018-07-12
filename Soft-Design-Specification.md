@@ -52,3 +52,5 @@ The sequence diagram demonstrates how the website will behave with everyday user
 
 
 ### Wireframes
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/homespage.png)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/homepage%20profile%20expanded.png)
