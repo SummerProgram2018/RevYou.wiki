@@ -17,7 +17,6 @@ The the first iteration of RevYou will only have a limited number of product and
 ## Related Documentation
 - [Risk Management](Project-inception#risk-management)
 - [[Soft-Design-Specification]]
-- [[SDS-Review-Summary]]
 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
