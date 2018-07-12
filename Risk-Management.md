@@ -1,4 +1,4 @@
-##Risk Table
+## Risk Table
 
 |Ref. #|Risk|Probability (1-5)|Impact (1-5)|
 |---|---|---|---|
@@ -36,7 +36,7 @@
 |Risk 25|Program organized not effectively; roles and reporting relationships not well defined|4|3|
 |Risk 26|Bad interface with the customer and the customer is not very involved in decisions regarding functionality and operation|-|-|
 |-|Management Method|||
-|Risk 27|Management metrics not defined and development progress not well tracked|2|2|
+|Risk 27|Management metrics not defined and development progress not well-tracked |2|2|
 |Risk 28|Project personnel not trained and used appropriately|1|1|
 |Risk 29|No adequate procedures and resources to assure product quality|3|3|
 |Risk 30|Change procedures or version control, including installation site(s) are not adequate|1|1|
@@ -55,13 +55,14 @@
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/Risk%20Matrix.png)
 
 Risk management matrix retrieved from documentation provided by Professor Richard Thomas for CSSE3002 semester one 2018.
+[01] Department of Energy Quality Managers Software Quality Assurance Subcommittee, "Software Risk Management:A Practical Guide”, Source/production information, Eb. 2000. [Online]. [Accessed: Jul. 09, 2018].
 
 ## Mitigation Plan
 
 |Risk |Outcome|Risk factor|Mitigation Plan|
 |---|---|---|---|
-|Risk 03|**Requirements unclear or in need of interpretation :** 1.The assigned work is unclear 2. Degree of depth regarding certain sections is unclear|IN|**Monitoring:** Asking the lecturer when unclear of requirements. **Risk Reduction:** Working with up to date information on the task|
-|Risk 05|**Requirements that are technically difficult to implement :** 1.Unable to scrape steam for data|H|**Monitoring :** Making sure we don’t waist too much time trying to get it to work **Risk reduction :** Having a backup plan if we can’t get the scraper to work|
-|Risk 10|**Not being able to use our code due to internet issues**|H|**Monitoring:** 1. Checking wifi signal constantly 2. Keeping up to date with the latest news from the IT department about the wifi problem. **Risk Reduction:** 1. Using ethernet cords when available and attempting to rely less on web based programs|
+|Risk 03|**Requirements unclear or in need of interpretation:** 1. The assigned work is unclear 2. The degree of depth regarding certain sections is unclear|IN|**Monitoring:** Asking the lecturer when unclear of requirements. **Risk Reduction:** Working with up to date information on the task|
+|Risk 05|**Requirements that are technically difficult to implement:** 1. Unable to scrape steam for data|H|**Monitoring :** Making sure we don’t waste too much time trying to get it to work **Risk reduction :** Having a backup plan if we can’t get the scraper to work|
+|Risk 10|**Not being able to use our code due to internet issues**|H|**Monitoring:** 1. Checking wifi signal constantly 2. Keeping up to date with the latest news from the IT department about the wifi problem. **Risk Reduction:** 1. Using ethernet cords when available and attempting to rely less on web-based programs|
 |Risk 25|**Some people due to language barriers being assigned tasks that were not well suited to their abilities, i.e programmer doing design documentation**|H|**Monitoring:** Every person in the group will still help out with other tasks outside of there given role so that everything is spread out **Risk Reduction:** Having floating roles, meaning having team members that do multiple roles at different times, some do documentation and then switch with coding when relevant and appropriate in time.|
-|Risk 32|**Project schedule inadequate or unstable** 1. Defined deadline for project is inadequate and not given enough time for work they are asking for 2. Constant unexpected deadlines appearing from thin air|IN|**Monitoring:** 1. Paying close attention to what we think we should be doing  2. Asking the lecturer if anything is ever unclear. **Risk Reduction:** Confirming with lecturer to insure our understanding of the schedule is correct with his understanding|
+|Risk 32|**Project schedule inadequate or unstable** 1. Defined deadline for the project is inadequate and not given enough time for work they are asking for 2. Constant unexpected deadlines appearing from thin air|IN|**Monitoring:** 1. Paying close attention to what we think we should be doing  2. Asking the lecturer if anything is ever unclear. **Risk Reduction:** Confirming with the lecturer to ensure our understanding of the schedule is correct with his understanding|
