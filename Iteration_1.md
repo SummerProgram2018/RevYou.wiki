@@ -75,7 +75,7 @@ The team has daily stand-ups where we discuss what we achieved yesterday and wha
 - Steven and Andrea working still on the homepage and implemented animations yesterday. No problems. The plan on implementing more features and styles to the homepage.
 -Mikaela finished the template for the profile page. No major problems. Plans on working more on documentation such as wireframes and sequence diagrams.
 
-** (12/07)
+## (12/07)
 - Yesterday James worked on securely hashing the passwords for our site, today he will be working on fleshing out reviews and the process of writing them
 - Yesterday Stephen and Andrea added more detail to the homepage (can now see most popular products) , today he is working on more of the Homepage
 - Yesterday Mikeala had some technical problems with loading the laptop, she was able to work on the sequence diagram. Today she hopes to finish of the sequence diagram and work on some wire frames.
