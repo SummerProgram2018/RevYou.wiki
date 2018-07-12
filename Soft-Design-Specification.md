@@ -33,7 +33,7 @@ This deployment diagram will aid in ensuring a majority of the non-functional re
 ### Behaviour: Sequence and/or State Diagrams
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/sequence%20diagram%20(1).png)
 
-
+The sequence diagram demonstrates how the website will behave with everyday user interactions that will be used on RevYou. The two separate databases can be shown in action with the sequence diagram demonstrating how they will work together on the website. The multi-stepped process of the upvote/ downvote calculation is displayed along with the reputation system.
 ### Persistence
 
 ### Non-functional Requirements
