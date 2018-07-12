@@ -31,6 +31,8 @@ This deployment diagram will aid in ensuring a majority of the non-functional re
 ### CRC Cards & Class Diagrams
 
 ### Behaviour: Sequence and/or State Diagrams
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/sequence%20diagram%20(1).png)
+
 
 ### Persistence
 
