@@ -16,7 +16,6 @@ The the first iteration of RevYou will only have a limited number of product and
 
 ## Related Documentation
 - [Risk Management](Project-inception#risk-management)
-- [[user manual]]
 - [[Soft-Design-Specification]]
 - [[SDS-Review-Summary]]
 
