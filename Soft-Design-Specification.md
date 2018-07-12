@@ -6,11 +6,12 @@
 
 RevYou will be an aggregated review sites, while many aggregated review sites already exist RevYou will focus on informing the user on what type of person is writing the reviews that they are reading. RevYou hopes that this will give there user more confidence when investing money and time into products.
 As well as having many fields to search for reviewers by RevYou hopes to implement the standard features of review sites, This includes :
+ - User sign up and log in
  - Searching for products
  - Searching for Reviews
  - Adding Reviews
 
-The the first iteration of RevYou it will focus solely on video games.
+The the first iteration of RevYou will only have a limited number of product and will only feature Games, Movies, Books and Boots. Further Iteration hope to expand the product types.
 
 
 ## Related Documentation
