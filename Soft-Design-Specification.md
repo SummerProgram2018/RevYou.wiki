@@ -28,6 +28,11 @@ The first iteration of RevYou will only have a limited number of products and wi
 This deployment diagram will aid in ensuring a majority of the non-functional requirements will be met by ensuring security and privacy. Separating the user account details and the rest of the review storage data into two different databases will make it harder for SQL injection statements to be inserted in the search bar.
 
 ### CRC Cards & Class Diagrams
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/crc%20-%20review%20edits.jpg)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/crc-%20review%20field.jpg)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/crc-review.jpg)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/crc-user.jpg)
+![]()
 
 ### Behaviour: Sequence and/or State Diagrams
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/sequence%20diagram%20(1).png)
