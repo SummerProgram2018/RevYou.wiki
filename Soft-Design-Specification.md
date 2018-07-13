@@ -41,11 +41,11 @@ The sequence diagram demonstrates how the website will behave with everyday user
 |NFR 01|The website shall be secure|
 |NFR 02|The website will protect account holders privacy and security of information|
 |NFR 03|The website will filter out illicit content from reviews|
-|NFR 04|The website will contain 0% illicit content|
+|NFR 04|The website will contain 0% illegal content|
 |NFR 05|The websites reviews will be ordered by most upvotes to most downvotes|
-|NFR 06|The website will allow users to remove there review at any time |
+|NFR 06|The website will allow users to remove their review at any time |
 |NFR 07|The website will allow users to create an account|
-|NFR 08|The website will allow users to delete there account at any time |
+|NFR 08|The website will allow users to delete their account at any time |
 |NFR 09|The website will allow customers to search for specific reviews |
 |NFR 10|The website will allow customers to specify the search parameters|
 
