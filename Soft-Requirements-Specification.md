@@ -66,6 +66,7 @@ The review searching user case demonstrates the process of searching and filteri
 
 #### UC2 - Income Streams
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/income%20streams.png)
+
 Income streams are how the website will provide revenue for us by advertisement and also keeping track of reviewers that are either paid for there reviews or are being supported by a company for doing a review.
 
 #### UC3 - Reputation
