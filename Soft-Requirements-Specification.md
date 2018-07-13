@@ -62,6 +62,8 @@ RevYou is an aggregated review site, meaning it takes reviews from other sites s
 #### UC1 - Review Searching
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/review%20searching.png)
 
+The review searching user case demonstrates the process of searching and filtering for reviews by a user. "Filter reviews by specification" extends "search for a review of type" as filtering reviews are optional but can also be done if users desire to.
+
 #### UC2 - Income Streams
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/income%20streams.png)
 
