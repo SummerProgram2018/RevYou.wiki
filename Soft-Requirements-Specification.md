@@ -77,6 +77,8 @@ The reputation use case explains the intricate nature of how the reputation calc
 #### UC4 - Account Handling
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/account%20handling.png)
 
+The account handling use case describes the details of how a customer and reviewer can create, edit, or remove their RevYou account. When a reviewer is creating an account it is important that they declare if they are being supported by a company for there reviews as this may affect there opinions of the product they are reviewing, especially if the company that is supporting them is a product that the reviewer is writing for. 
+
 ## User Stories
 
 As a young gamer, I want to enjoy every game that I buy so that I am not wasting money on bad games.
