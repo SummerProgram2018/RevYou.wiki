@@ -118,6 +118,11 @@ Unsupported hardware include, VR , racing wheels , joysticks, Wii fit boards, gu
 
 ### Homepage
 ![HomePage](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/homepage_1.PNG)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/prototype-homepage.PNG)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/prototype-expanded-homepage.PNG)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/prototype-review-page.PNG)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/prototype-search-results.PNG)
+![]()
 ### Profile Page
 
 The image for the "no user profile photo uploaded" image was obtained using the creative commons license.
