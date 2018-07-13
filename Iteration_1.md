@@ -105,7 +105,5 @@ The team has daily stand-ups where we discuss what we achieved yesterday and wha
 - So far we have not encountered any major problems with the UI, we have had trouble deciding on a background for our site
 - There were a few parts of the documents we had  to write where we were unsure what they should be filled with (This part for example)
 
-### Process, Methods & Tools
-
 ## Next Iteration Planning
 Due to the time constraint, the team is currently only focusing on iteration 1
