@@ -72,6 +72,8 @@ Income streams are how the website will provide revenue for us by advertisement 
 #### UC3 - Reputation
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/reputation.png)
 
+The reputation use case explains the intricate nature of how the reputation calculations work within the website. Upvote and downvote are included in "edit reputations of reviewer" as a reviewers reputation score is determined by how many upvotes compared to downvotes they have received amongst all of their written reviews. Re-sorting of the review order must happen after the editing of the reviewer's reputation score. Once a single review has been upvoted or downvoted, the individual reputation score for that review changes, which in term effects its order of appearance on the product review page.
+
 #### UC4 - Account Handling
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/account%20handling.png)
 
