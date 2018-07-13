@@ -81,6 +81,12 @@ The team has daily stand-ups where we discuss what we achieved yesterday and wha
 - Yesterday Mikeala had some technical problems with loading the laptop, she was able to work on the sequence diagram. Today she hopes to finish of the sequence diagram and work on some wire frames.
 - Christopher is still working on slides and layout of our presentation
 
+## (13/7)
+ - Yesterday James implemented the ability to edit user setting and edit reviews, James will be helping out with working on the documentation and presentation today
+ - Saturday Stephan and Andrea worked on more features of the home page.
+ - Yesterday tony added many features to the review page, today tony is working on editing the reviews, then he will help with bits of the documentation.
+ - yesterday Mikeala finished the sequence diagram and the wire frames, today she plans to help Tony and James with the CRC and class diagrams 
+ - Chris will be sorting out details of the presentation
 ## Retrospective (1)
 
 ### What did you do?
