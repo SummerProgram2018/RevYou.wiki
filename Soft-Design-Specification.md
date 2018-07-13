@@ -32,6 +32,8 @@ This deployment diagram will aid in ensuring a majority of the non-functional re
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/crc-%20review%20field.jpg)
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/crc-review.jpg)
 ![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/crc-user.jpg)
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/crc-product.jpg)
+![]()
 ![]()
 
 ### Behaviour: Sequence and/or State Diagrams
