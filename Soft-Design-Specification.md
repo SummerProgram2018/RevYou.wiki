@@ -42,6 +42,7 @@ This deployment diagram will aid in ensuring a majority of the non-functional re
 The sequence diagram demonstrates how the website will behave with everyday user interactions that will be used on RevYou. The two separate databases can be shown in action with the sequence diagram demonstrating how they will work together on the website. The multi-stepped process of the upvote/ downvote calculation is displayed along with the reputation system.
 ### Persistence
 
+![](https://github.com/SummerProgram2018/RevYou/blob/master/public/images/Screenshot%20from%202018-07-13%2013-06-32.png)
 ### Non-functional Requirements
 |Ref. #|Description|
 |---|---|
