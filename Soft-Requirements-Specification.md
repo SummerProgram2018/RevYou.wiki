@@ -29,6 +29,7 @@ Premium account membership is not within the scope of the whole project. A mobil
 | CoffeeScript | Is a coding language that makes writing JavaScript easier and more efficient. |
 | Trello | Trello is a task board management system created by Atlassian that has been used to keep track of our tasks throughout this project. |
 | Reputation | Reputation is given to both a reviewer and reviews. A review receives a high reputation by having more upvotes compared to downvotes then other reviews. The more upvotes a review has, the higher up the review will be on the review ordering list of view. A reviewer receives a reputation by having more reviews with more upvotes compared to downvotes. |
+| LESS| Less is a CSS preprocessor, allows you to do more stuff with base CSS, the slogan for "less" is do more with less. |
 
 ### Overview
 
